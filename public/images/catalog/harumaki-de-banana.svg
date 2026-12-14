@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <title>Harumaki de Banana (imagem ilustrativa)</title>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%"><stop offset="0" stop-color="#2E1D1D"/><stop offset="1" stop-color="#0B0909"/></radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBF7F0"/><stop offset="1" stop-color="#CFC4B3"/></linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  
+  <ellipse cx="408" cy="318" rx="221" ry="209" fill="#000" transform="rotate(0 408 318)" opacity="0.35"/>
+  <circle cx="400" cy="300" r="215" fill="url(#rim)" />
+  <circle cx="400" cy="300" r="189" fill="#F7F2EA" />
+  <circle cx="400" cy="300" r="185" fill="none" stroke="#E6DDCF" stroke-width="2"/><g transform="rotate(-8 400 210)">
+      <rect x="280" y="182" width="250" height="76" rx="36" fill="#000" transform="rotate(0 405 220)" opacity="0.28"/>
+      <rect x="270" y="172" width="260" height="76" rx="36" fill="#CF8A2F" transform="rotate(0 400 210)" />
+      <rect x="280" y="180" width="240" height="52" rx="26" fill="#E9B25A" transform="rotate(0 400 206)" />
+      <rect x="300" y="186" width="150" height="10" rx="5" fill="#F7D58E" transform="rotate(0 375 191)" opacity="0.8"/>
+      <ellipse cx="528" cy="210" rx="14" ry="36" fill="#F6E6A6" transform="rotate(0 528 210)" /><ellipse cx="528" cy="210" rx="8" ry="22" fill="#E8C566" transform="rotate(0 528 210)" />
+      <path d="M300 190 q 14 -24 28 0 t 28 0 t 28 0 t 28 0 t 28 0 t 28 0 t 28 0" fill="none" stroke="#3A1C10" stroke-width="6" stroke-linecap="round" opacity="0.9"/>
+    </g><g transform="rotate(4 400 305)">
+      <rect x="280" y="277" width="250" height="76" rx="36" fill="#000" transform="rotate(0 405 315)" opacity="0.28"/>
+      <rect x="270" y="267" width="260" height="76" rx="36" fill="#CF8A2F" transform="rotate(0 400 305)" />
+      <rect x="280" y="275" width="240" height="52" rx="26" fill="#E9B25A" transform="rotate(0 400 301)" />
+      <rect x="300" y="281" width="150" height="10" rx="5" fill="#F7D58E" transform="rotate(0 375 286)" opacity="0.8"/>
+      <ellipse cx="528" cy="305" rx="14" ry="36" fill="#F6E6A6" transform="rotate(0 528 305)" /><ellipse cx="528" cy="305" rx="8" ry="22" fill="#E8C566" transform="rotate(0 528 305)" />
+      <path d="M300 285 q 14 -24 28 0 t 28 0 t 28 0 t 28 0 t 28 0 t 28 0 t 28 0" fill="none" stroke="#3A1C10" stroke-width="6" stroke-linecap="round" opacity="0.9"/>
+    </g><g transform="rotate(-4 400 398)">
+      <rect x="280" y="370" width="250" height="76" rx="36" fill="#000" transform="rotate(0 405 408)" opacity="0.28"/>
+      <rect x="270" y="360" width="260" height="76" rx="36" fill="#CF8A2F" transform="rotate(0 400 398)" />
+      <rect x="280" y="368" width="240" height="52" rx="26" fill="#E9B25A" transform="rotate(0 400 394)" />
+      <rect x="300" y="374" width="150" height="10" rx="5" fill="#F7D58E" transform="rotate(0 375 379)" opacity="0.8"/>
+      <ellipse cx="528" cy="398" rx="14" ry="36" fill="#F6E6A6" transform="rotate(0 528 398)" /><ellipse cx="528" cy="398" rx="8" ry="22" fill="#E8C566" transform="rotate(0 528 398)" />
+      <path d="M300 378 q 14 -24 28 0 t 28 0 t 28 0 t 28 0 t 28 0 t 28 0 t 28 0" fill="none" stroke="#3A1C10" stroke-width="6" stroke-linecap="round" opacity="0.9"/>
+    </g>
+      <circle cx="550" cy="170" r="24" fill="#F6E6A6" /><circle cx="550" cy="170" r="10" fill="#E8C566" />
+      <circle cx="260" cy="150" r="2.6" fill="#fff" opacity="0.8"/><circle cx="296" cy="158" r="2.6" fill="#fff" opacity="0.8"/><circle cx="332" cy="166" r="2.6" fill="#fff" opacity="0.8"/><circle cx="368" cy="154" r="2.6" fill="#fff" opacity="0.8"/><circle cx="404" cy="162" r="2.6" fill="#fff" opacity="0.8"/><circle cx="440" cy="150" r="2.6" fill="#fff" opacity="0.8"/><circle cx="476" cy="158" r="2.6" fill="#fff" opacity="0.8"/><circle cx="512" cy="166" r="2.6" fill="#fff" opacity="0.8"/>
+      <g transform="translate(230 430) rotate(60) scale(0.9)"><path d="M0 -26 C 18 -12 18 12 0 26 C -18 12 -18 -12 0 -26 Z" fill="#3F7D3A"/><line x1="0" y1="-20" x2="0" y2="22" stroke="#2A5C27" stroke-width="2"/></g>
+  <text x="782" y="584" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#F6EDE0" opacity="0.8">imagem ilustrativa</text>
+</svg>

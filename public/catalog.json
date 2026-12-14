@@ -1,0 +1,184 @@
+{
+  "categories": [
+    {
+      "id": "entradas",
+      "name": "Entradas",
+      "sortOrder": 1
+    },
+    {
+      "id": "sushis-e-sashimis",
+      "name": "Sushis e Sashimis",
+      "sortOrder": 2
+    },
+    {
+      "id": "pratos-quentes",
+      "name": "Pratos Quentes",
+      "sortOrder": 3
+    },
+    {
+      "id": "sobremesas",
+      "name": "Sobremesas",
+      "sortOrder": 4
+    },
+    {
+      "id": "bebidas",
+      "name": "Bebidas",
+      "sortOrder": 5
+    }
+  ],
+  "products": [
+    {
+      "id": "gyoza",
+      "name": "Gyoza",
+      "description": "Pastéis japoneses grelhados, recheados com carne suína e legumes.",
+      "categoryId": "entradas",
+      "imagePath": "/images/catalog/gyoza.svg",
+      "price": 32.9,
+      "sortOrder": 1,
+      "published": true,
+      "featured": false
+    },
+    {
+      "id": "missoshiru",
+      "name": "Missoshiru",
+      "description": "Sopa de missô com tofu, cebolinha e alga wakame.",
+      "categoryId": "entradas",
+      "imagePath": "/images/catalog/missoshiru.svg",
+      "price": 18.9,
+      "sortOrder": 2,
+      "published": true,
+      "featured": false
+    },
+    {
+      "id": "combinado-especial",
+      "name": "Combinado Especial",
+      "description": "Seleção de nigiris, makis e uramakis servida em tábua.",
+      "categoryId": "sushis-e-sashimis",
+      "imagePath": "/images/catalog/combinado-especial.svg",
+      "price": 119.9,
+      "sortOrder": 3,
+      "published": true,
+      "featured": true
+    },
+    {
+      "id": "sashimi-de-salmao",
+      "name": "Sashimi de Salmão",
+      "description": "Fatias finas de salmão fresco, acompanhadas de wasabi e shoyu.",
+      "categoryId": "sushis-e-sashimis",
+      "imagePath": "/images/catalog/sashimi-de-salmao.svg",
+      "price": 64.9,
+      "sortOrder": 4,
+      "published": true,
+      "featured": true
+    },
+    {
+      "id": "uramaki-filadelfia",
+      "name": "Uramaki Filadélfia",
+      "description": "Uramakis de salmão com cream cheese, envoltos em gergelim.",
+      "categoryId": "sushis-e-sashimis",
+      "imagePath": "/images/catalog/uramaki-filadelfia.svg",
+      "price": 42.9,
+      "sortOrder": 5,
+      "published": true,
+      "featured": false
+    },
+    {
+      "id": "temaki-filadelfia-a-melhor-versao",
+      "name": "Temaki Filadélfia (a melhor versão)",
+      "description": "Temaki Filadélfia 1",
+      "categoryId": "sushis-e-sashimis",
+      "imagePath": "/images/catalog/img-138cfbfcece7.jpg",
+      "sortOrder": 6,
+      "published": true,
+      "featured": true
+    },
+    {
+      "id": "yakisoba",
+      "name": "Yakisoba",
+      "description": "Macarrão salteado com legumes, carne e molho shoyu.",
+      "categoryId": "pratos-quentes",
+      "imagePath": "/images/catalog/yakisoba.svg",
+      "price": 49.9,
+      "sortOrder": 7,
+      "published": true,
+      "featured": false
+    },
+    {
+      "id": "tempura-de-camarao",
+      "name": "Tempurá de Camarão",
+      "description": "Camarões e legumes empanados em massa leve e crocante.",
+      "categoryId": "pratos-quentes",
+      "imagePath": "/images/catalog/tempura-de-camarao.svg",
+      "price": 58.9,
+      "sortOrder": 8,
+      "published": true,
+      "featured": false
+    },
+    {
+      "id": "frango-teriyaki",
+      "name": "Frango Teriyaki",
+      "description": "Frango grelhado com molho teriyaki, arroz japonês e gergelim.",
+      "categoryId": "pratos-quentes",
+      "imagePath": "/images/catalog/frango-teriyaki.svg",
+      "price": 52.9,
+      "sortOrder": 9,
+      "published": true,
+      "featured": false
+    },
+    {
+      "id": "mochi",
+      "name": "Mochi",
+      "description": "Bolinhos de arroz glutinoso macios, em três sabores.",
+      "categoryId": "sobremesas",
+      "imagePath": "/images/catalog/mochi.svg",
+      "price": 26.9,
+      "sortOrder": 10,
+      "published": true,
+      "featured": false
+    },
+    {
+      "id": "harumaki-de-banana",
+      "name": "Harumaki de Banana",
+      "description": "Rolinhos fritos recheados com banana e cobertos com calda de chocolate.",
+      "categoryId": "sobremesas",
+      "imagePath": "/images/catalog/harumaki-de-banana.svg",
+      "price": 24.9,
+      "sortOrder": 11,
+      "published": true,
+      "featured": false
+    },
+    {
+      "id": "cha-verde",
+      "name": "Chá Verde",
+      "description": "Chá verde japonês, servido quente ou gelado.",
+      "categoryId": "bebidas",
+      "imagePath": "/images/catalog/cha-verde.svg",
+      "price": 12.9,
+      "sortOrder": 12,
+      "published": true,
+      "featured": false
+    },
+    {
+      "id": "limonada-suica",
+      "name": "Limonada Suíça",
+      "description": "Limão tahiti batido com gelo e um toque de hortelã.",
+      "categoryId": "bebidas",
+      "imagePath": "/images/catalog/limonada-suica.svg",
+      "price": 16.9,
+      "sortOrder": 13,
+      "published": true,
+      "featured": false
+    },
+    {
+      "id": "suco-de-laranja",
+      "name": "Suco de Laranja",
+      "description": "Laranja espremida na hora, sem açúcar.",
+      "categoryId": "bebidas",
+      "imagePath": "/images/catalog/suco-de-laranja.svg",
+      "price": 14.9,
+      "sortOrder": 14,
+      "published": true,
+      "featured": false
+    }
+  ]
+}

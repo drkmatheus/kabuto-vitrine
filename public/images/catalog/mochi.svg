@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <title>Mochi (imagem ilustrativa)</title>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%"><stop offset="0" stop-color="#2E1D1D"/><stop offset="1" stop-color="#0B0909"/></radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBF7F0"/><stop offset="1" stop-color="#CFC4B3"/></linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  
+  <ellipse cx="408" cy="318" rx="221" ry="209" fill="#000" transform="rotate(0 408 318)" opacity="0.35"/>
+  <circle cx="400" cy="300" r="215" fill="url(#rim)" />
+  <circle cx="400" cy="300" r="189" fill="#F7F2EA" />
+  <circle cx="400" cy="300" r="185" fill="none" stroke="#E6DDCF" stroke-width="2"/><g transform="translate(400 320) rotate(80) scale(6)"><path d="M0 -26 C 18 -12 18 12 0 26 C -18 12 -18 -12 0 -26 Z" fill="#4C8F42"/><line x1="0" y1="-20" x2="0" y2="22" stroke="#2A5C27" stroke-width="2"/></g>
+      
+      <ellipse cx="310" cy="337" rx="66" ry="58" fill="#000" transform="rotate(0 310 337)" opacity="0.28"/>
+      <circle cx="305" cy="325" r="64" fill="#E9E4DA" /><circle cx="305" cy="323" r="60" fill="#FFFFFF" />
+      <ellipse cx="287" cy="301" rx="28" ry="12" fill="#fff" transform="rotate(-25 287 301)" opacity="0.55"/>
+      <circle cx="275" cy="335" r="2.2" fill="#fff" opacity="0.7"/><circle cx="325" cy="347" r="2.2" fill="#fff" opacity="0.7"/><circle cx="335" cy="305" r="2.2" fill="#fff" opacity="0.7"/><circle cx="295" cy="359" r="2.2" fill="#fff" opacity="0.7"/><circle cx="305" cy="291" r="2.2" fill="#fff" opacity="0.7"/>
+      
+      <ellipse cx="475" cy="277" rx="66" ry="58" fill="#000" transform="rotate(0 475 277)" opacity="0.28"/>
+      <circle cx="470" cy="265" r="64" fill="#EBAEBE" /><circle cx="470" cy="263" r="60" fill="#F8CBD6" />
+      <ellipse cx="452" cy="241" rx="28" ry="12" fill="#fff" transform="rotate(-25 452 241)" opacity="0.55"/>
+      <circle cx="440" cy="275" r="2.2" fill="#fff" opacity="0.7"/><circle cx="490" cy="287" r="2.2" fill="#fff" opacity="0.7"/><circle cx="500" cy="245" r="2.2" fill="#fff" opacity="0.7"/><circle cx="460" cy="299" r="2.2" fill="#fff" opacity="0.7"/><circle cx="470" cy="231" r="2.2" fill="#fff" opacity="0.7"/>
+      
+      <ellipse cx="467" cy="407" rx="66" ry="58" fill="#000" transform="rotate(0 467 407)" opacity="0.28"/>
+      <circle cx="462" cy="395" r="64" fill="#A9CC8E" /><circle cx="462" cy="393" r="60" fill="#C9E5B0" />
+      <ellipse cx="444" cy="371" rx="28" ry="12" fill="#fff" transform="rotate(-25 444 371)" opacity="0.55"/>
+      <circle cx="432" cy="405" r="2.2" fill="#fff" opacity="0.7"/><circle cx="482" cy="417" r="2.2" fill="#fff" opacity="0.7"/><circle cx="492" cy="375" r="2.2" fill="#fff" opacity="0.7"/><circle cx="452" cy="429" r="2.2" fill="#fff" opacity="0.7"/><circle cx="462" cy="361" r="2.2" fill="#fff" opacity="0.7"/>
+  <text x="782" y="584" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#F6EDE0" opacity="0.8">imagem ilustrativa</text>
+</svg>

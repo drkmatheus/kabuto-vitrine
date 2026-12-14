@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <title>Tempurá de Camarão (imagem ilustrativa)</title>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%"><stop offset="0" stop-color="#2E1D1D"/><stop offset="1" stop-color="#0B0909"/></radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBF7F0"/><stop offset="1" stop-color="#CFC4B3"/></linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  
+  <ellipse cx="408" cy="318" rx="221" ry="209" fill="#000" transform="rotate(0 408 318)" opacity="0.35"/>
+  <circle cx="400" cy="300" r="215" fill="url(#rim)" />
+  <circle cx="400" cy="300" r="189" fill="#F7F2EA" />
+  <circle cx="400" cy="300" r="185" fill="none" stroke="#E6DDCF" stroke-width="2"/>
+      <rect x="265" y="188" width="270" height="224" rx="8" fill="#F4EEDD" transform="rotate(-5 400 300)" />
+      <g transform="translate(345 226) rotate(-6) scale(0.85)">
+      <ellipse cx="4" cy="14" rx="92" ry="30" fill="#000" opacity="0.25"/>
+      <path d="M-90 0 C -60 -46, 40 -50, 80 -8 C 92 4, 86 26, 66 28 C 20 42, -60 36, -90 0 Z" fill="#D9A04A"/>
+      <path d="M-82 0 C -56 -38, 36 -42, 72 -8 C 82 2, 78 20, 62 22 C 18 34, -54 30, -82 0 Z" fill="#E8B65C"/>
+      <circle cx="-60" cy="-6" r="6" fill="#F6D488" opacity="0.8"/><circle cx="-35" cy="4" r="6" fill="#F6D488" opacity="0.8"/><circle cx="-10" cy="-6" r="6" fill="#F6D488" opacity="0.8"/><circle cx="15" cy="4" r="6" fill="#F6D488" opacity="0.8"/><circle cx="40" cy="-6" r="6" fill="#F6D488" opacity="0.8"/>
+      <g transform="translate(92 6)">
+        <ellipse cx="14" cy="-12" rx="22" ry="8" fill="#E2562B" transform="rotate(-25 14 -12)"/>
+        <ellipse cx="18" cy="2" rx="24" ry="8" fill="#EA6A36"/>
+        <ellipse cx="14" cy="16" rx="22" ry="8" fill="#E2562B" transform="rotate(25 14 16)"/>
+      </g>
+    </g><g transform="translate(350 302) rotate(4) scale(0.85)">
+      <ellipse cx="4" cy="14" rx="92" ry="30" fill="#000" opacity="0.25"/>
+      <path d="M-90 0 C -60 -46, 40 -50, 80 -8 C 92 4, 86 26, 66 28 C 20 42, -60 36, -90 0 Z" fill="#D9A04A"/>
+      <path d="M-82 0 C -56 -38, 36 -42, 72 -8 C 82 2, 78 20, 62 22 C 18 34, -54 30, -82 0 Z" fill="#E8B65C"/>
+      <circle cx="-60" cy="-6" r="6" fill="#F6D488" opacity="0.8"/><circle cx="-35" cy="4" r="6" fill="#F6D488" opacity="0.8"/><circle cx="-10" cy="-6" r="6" fill="#F6D488" opacity="0.8"/><circle cx="15" cy="4" r="6" fill="#F6D488" opacity="0.8"/><circle cx="40" cy="-6" r="6" fill="#F6D488" opacity="0.8"/>
+      <g transform="translate(92 6)">
+        <ellipse cx="14" cy="-12" rx="22" ry="8" fill="#E2562B" transform="rotate(-25 14 -12)"/>
+        <ellipse cx="18" cy="2" rx="24" ry="8" fill="#EA6A36"/>
+        <ellipse cx="14" cy="16" rx="22" ry="8" fill="#E2562B" transform="rotate(25 14 16)"/>
+      </g>
+    </g><g transform="translate(342 378) rotate(-3) scale(0.85)">
+      <ellipse cx="4" cy="14" rx="92" ry="30" fill="#000" opacity="0.25"/>
+      <path d="M-90 0 C -60 -46, 40 -50, 80 -8 C 92 4, 86 26, 66 28 C 20 42, -60 36, -90 0 Z" fill="#D9A04A"/>
+      <path d="M-82 0 C -56 -38, 36 -42, 72 -8 C 82 2, 78 20, 62 22 C 18 34, -54 30, -82 0 Z" fill="#E8B65C"/>
+      <circle cx="-60" cy="-6" r="6" fill="#F6D488" opacity="0.8"/><circle cx="-35" cy="4" r="6" fill="#F6D488" opacity="0.8"/><circle cx="-10" cy="-6" r="6" fill="#F6D488" opacity="0.8"/><circle cx="15" cy="4" r="6" fill="#F6D488" opacity="0.8"/><circle cx="40" cy="-6" r="6" fill="#F6D488" opacity="0.8"/>
+      <g transform="translate(92 6)">
+        <ellipse cx="14" cy="-12" rx="22" ry="8" fill="#E2562B" transform="rotate(-25 14 -12)"/>
+        <ellipse cx="18" cy="2" rx="24" ry="8" fill="#EA6A36"/>
+        <ellipse cx="14" cy="16" rx="22" ry="8" fill="#E2562B" transform="rotate(25 14 16)"/>
+      </g>
+    </g>
+      <circle cx="492" cy="220" r="26" fill="#F2A33A" /><circle cx="492" cy="220" r="18" fill="#F6D488" />
+      <circle cx="496" cy="278" r="24" fill="#F2A33A" /><circle cx="496" cy="278" r="16" fill="#F6D488" />
+      <rect x="462" y="318" width="66" height="20" rx="10" fill="#4E9A3E" transform="rotate(25 495 328)" />
+      <circle cx="498" cy="376" r="34" fill="#F7F2EA" /><circle cx="498" cy="376" r="28" fill="#8A5A2E" /><circle cx="498" cy="376" r="12" fill="#F8F4E6" />
+  <text x="782" y="584" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#F6EDE0" opacity="0.8">imagem ilustrativa</text>
+</svg>

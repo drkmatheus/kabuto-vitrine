@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <title>Suco de Laranja (imagem ilustrativa)</title>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%"><stop offset="0" stop-color="#2E1D1D"/><stop offset="1" stop-color="#0B0909"/></radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBF7F0"/><stop offset="1" stop-color="#CFC4B3"/></linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="410" cy="324" rx="212" ry="200" fill="#000" transform="rotate(0 410 324)" opacity="0.4"/>
+      <circle cx="400" cy="300" r="205" fill="#FFE6C4" opacity="0.5"/><circle cx="400" cy="300" r="190" fill="#F28A1C" /><circle cx="400" cy="300" r="170" fill="#F7A33A" />
+      <circle cx="360" cy="250" r="60" fill="#FFC06A" opacity="0.55"/>
+      <circle cx="470" cy="280" r="62" fill="#F08A00" /><circle cx="470" cy="280" r="52" fill="#FFB04A" /><line x1="470" y1="280" x2="514" y2="280" stroke="#FFD08A" stroke-width="4" stroke-linecap="round" /><line x1="470" y1="280" x2="505.59674775249766" y2="305.8625511008688" stroke="#FFD08A" stroke-width="4" stroke-linecap="round" /><line x1="470" y1="280" x2="483.59674775249766" y2="321.84648671698676" stroke="#FFD08A" stroke-width="4" stroke-linecap="round" /><line x1="470" y1="280" x2="456.40325224750234" y2="321.84648671698676" stroke="#FFD08A" stroke-width="4" stroke-linecap="round" /><line x1="470" y1="280" x2="434.40325224750234" y2="305.8625511008688" stroke="#FFD08A" stroke-width="4" stroke-linecap="round" /><line x1="470" y1="280" x2="426" y2="280" stroke="#FFD08A" stroke-width="4" stroke-linecap="round" /><line x1="470" y1="280" x2="434.40325224750234" y2="254.1374488991312" stroke="#FFD08A" stroke-width="4" stroke-linecap="round" /><line x1="470" y1="280" x2="456.4032522475023" y2="238.15351328301324" stroke="#FFD08A" stroke-width="4" stroke-linecap="round" /><line x1="470" y1="280" x2="483.59674775249766" y2="238.15351328301324" stroke="#FFD08A" stroke-width="4" stroke-linecap="round" /><line x1="470" y1="280" x2="505.59674775249766" y2="254.1374488991312" stroke="#FFD08A" stroke-width="4" stroke-linecap="round" />
+      <line x1="340" y1="110" x2="280" y2="330" stroke="#2B8A57" stroke-width="12" stroke-linecap="round" />
+  <text x="782" y="584" text-anchor="end" font-family="Arial, sans-serif" font-size="17" fill="#F6EDE0" opacity="0.8">imagem ilustrativa</text>
+</svg>
