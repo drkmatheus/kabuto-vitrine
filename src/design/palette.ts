@@ -1,14 +1,13 @@
 /**
- * Paleta do site (referência: "Sabor & Mesa").
+ * Paleta do site (referência: logo e fachada do Restaurante Kabuto — preto e
+ * vermelho, com creme nas áreas de leitura).
  *
  * Fonte única das cores: o Tailwind lê este módulo e `contrast.test.ts` confere
  * os pares texto/fundo realmente usados contra o WCAG 2.2 AA.
  */
 export const palette = {
-  /** Fundos escuros: cabeçalho, hero e rodapé. */
-  espresso: { DEFAULT: '#1A120D', 800: '#241911', 700: '#34261B' },
-  /** Faixa "Qualidade em cada detalhe". */
-  forest: { DEFAULT: '#222B22', 700: '#2E3A2D' },
+  /** Fundos escuros: cabeçalho, hero e rodapé (o preto do logo e do portão). */
+  night: { DEFAULT: '#0B0909', 800: '#171212', 700: '#271D1D' },
 
   /** Fundos claros. */
   cream: { DEFAULT: '#FBF7F0', 100: '#F4ECDF' },
@@ -16,17 +15,22 @@ export const palette = {
   line: '#E3D8C5',
 
   /** Texto sobre fundo claro. */
-  ink: '#2A1E16',
-  muted: '#675849',
-  /** Dourado escuro: preços e destaques em texto sobre fundo claro. */
-  bronze: '#7F5A1C',
+  ink: '#201817',
+  muted: '#5F5551',
 
   /** Texto sobre fundo escuro. */
-  onDark: '#F6EDE0',
-  onDarkMuted: '#CDBDA9',
+  onDark: '#F8F3EE',
+  onDarkMuted: '#D3C9C3',
 
-  /** Dourado de acento: botões, bordas e texto sobre fundo escuro. */
-  gold: { DEFAULT: '#D9B26A', 600: '#B88B3D' },
+  /** Vermelho da marca (kanji do logo e paredes da fachada). */
+  crimson: {
+    /** Preenchimentos: botões, avatar, aba ativa. Texto claro por cima. */
+    DEFAULT: '#D4161B',
+    /** Sobre fundo claro (preços, rótulos, foco), hover dos botões e faixa "Sobre". */
+    700: '#A8121A',
+    /** Sobre fundo escuro: rótulos, bordas, links ativos e a marca do logo. */
+    400: '#F72A2F',
+  },
 
   /** Estados. */
   leaf: { DEFAULT: '#2B5A21', soft: '#DDEBD4' },
