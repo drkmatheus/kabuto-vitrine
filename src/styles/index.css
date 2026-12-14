@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    /* Evita salto de layout quando a barra de rolagem aparece. */
+    scrollbar-gutter: stable;
+  }
+
+  body {
+    @apply bg-cream font-sans text-ink antialiased;
+  }
+
+  ::selection {
+    @apply bg-crimson-400 text-night;
+  }
+
+  /*
+   * Foco visível em todo elemento interativo (WCAG 2.4.7/2.4.11). Vermelho escuro sobre
+   * fundos claros e vermelho claro sobre fundos escuros: ambos com contraste >= 3:1.
+   */
+  :focus-visible {
+    outline: 3px solid theme('colors.crimson.700');
+    outline-offset: 2px;
+  }
+  .on-dark :focus-visible {
+    outline-color: theme('colors.crimson.400');
+  }
+  /* Cartões claros dentro de uma área escura voltam ao foco vermelho escuro. */
+  .on-light :focus-visible {
+    outline-color: theme('colors.crimson.700');
+  }
+  /* Faixa vermelha ("Qualidade em cada detalhe"): o foco claro é o que contrasta com ela. */
+  .on-crimson :focus-visible {
+    outline-color: theme('colors.onDark');
+  }
+
+  /* Diálogo modal aberto: a página atrás não deve rolar. */
+  body:has(dialog[open]) {
+    overflow: hidden;
+  }
+
+  /* Alvo do salto de âncora/skip link: não deve ficar sob o cabeçalho fixo. */
+  [id] {
+    scroll-margin-top: 5rem;
+  }
+
+  /* Respeita a preferência do sistema por menos movimento (WCAG 2.3.3). */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  /* Modo de alto contraste do Windows: mantém bordas e foco visíveis. */
+  @media (forced-colors: active) {
+    :focus-visible {
+      outline-color: Highlight;
+    }
+  }
+}
+
+@layer components {
+  .field {
+    @apply block min-h-11 w-full rounded-xl border border-muted/70 bg-paper px-4 py-2.5 text-base text-ink placeholder:text-muted/80 sm:text-sm;
+  }
+  .field[aria-invalid='true'] {
+    @apply border-danger;
+  }
+  .field-label {
+    @apply mb-1.5 block text-sm font-semibold text-ink;
+  }
+  .field-error {
+    @apply mt-1.5 text-sm font-medium text-danger;
+  }
+  .field-hint {
+    @apply mt-1.5 text-sm text-muted;
+  }
+}
