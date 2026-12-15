@@ -1,0 +1,5 @@
+# Configuração do Cloudflare Pages (usada por `wrangler pages dev`).
+# Variáveis e secrets NÃO ficam aqui: use `.dev.vars` (local) ou o painel do
+# Cloudflare Pages (produção). Veja o README.
+name = "cms-teste"
+compatibility_date = "2026-12-01"
