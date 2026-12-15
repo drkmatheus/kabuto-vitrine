@@ -1,0 +1,24 @@
+# Variáveis das Pages Functions (servidor) no desenvolvimento local com
+# `npm run cf:dev`. Copie para `.dev.vars` (ignorado pelo Git).
+#
+# Em produção, cadastre estas mesmas chaves no Cloudflare Pages
+# (Settings → Variables and Secrets), usando "Secret" para GITHUB_TOKEN,
+# SUPABASE_ANON_KEY e ADMIN_USER_IDS. Nenhuma delas vai para o navegador.
+
+# Mesmos valores públicos do frontend (a Function valida o token da sessão no Supabase).
+SUPABASE_URL=
+SUPABASE_ANON_KEY=
+
+# UUIDs (separados por vírgula) das contas autorizadas a publicar.
+# Supabase → Authentication → Users → coluna "User UID". E-mail NÃO é aceito.
+ADMIN_USER_IDS=
+
+# Fine-grained Personal Access Token restrito a ESTE repositório, com a única
+# permissão "Contents: Read and write".
+GITHUB_TOKEN=
+GITHUB_OWNER=
+GITHUB_REPO=
+GITHUB_BRANCH=main
+
+# Origens extras aceitas pela API (além do próprio site). Ex.: o Vite em dev.
+ALLOWED_ORIGIN=http://localhost:5173
