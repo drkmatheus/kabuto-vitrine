@@ -1,4 +1,4 @@
-# Restaurante Kabuto — vitrine digital com CMS próprio
+# Restaurante Kabuto — vitrine digital com CMS próprio - Projeto de trabalho para a Uninter para meu curso de ADS
 
 Vitrine pública de um restaurante (página inicial, cardápio) e painel administrativo (`/admin`) para
 gerenciar o catálogo. **Não há** carrinho, pedidos, pagamentos, cadastro de clientes nem banco de dados
