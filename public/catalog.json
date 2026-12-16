@@ -126,6 +126,16 @@
       "sortOrder": 10,
       "published": true,
       "featured": false
+    },
+    {
+      "id": "hot-roll",
+      "name": "Hot Roll",
+      "description": "Empanado de futomaki com salmão, creme cheese e cebolinha.",
+      "categoryId": "pratos-quentes",
+      "imagePath": "/images/catalog/img-6099f132f990.jpg",
+      "sortOrder": 11,
+      "published": true,
+      "featured": false
     }
   ]
 }
