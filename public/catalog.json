@@ -136,6 +136,17 @@
       "sortOrder": 11,
       "published": true,
       "featured": false
+    },
+    {
+      "id": "rafazera-combo",
+      "name": "Rafazera Combo",
+      "description": "50 Temakis Big\n90 Uramaki\n120 Jhow\n450 Sashimi de Salmão\n950 Sashimi de Atum",
+      "categoryId": "sushis-e-sashimis",
+      "imagePath": "/images/catalog/img-05444581891d.jpg",
+      "price": 11959.9,
+      "sortOrder": 12,
+      "published": true,
+      "featured": false
     }
   ]
 }
